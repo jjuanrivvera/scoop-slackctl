@@ -1,12 +1,12 @@
 {
-    "version": "0.4.14",
+    "version": "0.4.15",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/slackctl/releases/download/v0.4.14/slackctl_0.4.14_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/slackctl/releases/download/v0.4.15/slackctl_0.4.15_windows_amd64.zip",
             "bin": [
                 "slackctl.exe"
             ],
-            "hash": "40c0fbca3650e7f735e46cb7ef7907137c151488d15d6c65adcd97609a870373"
+            "hash": "a531d59523be3dbbc0998f2cee9dfe886bc0e04d103dcfea3d5b0ec3ed1576e5"
         }
     }
 }
